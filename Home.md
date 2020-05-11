@@ -1,1 +1,1 @@
-Welcome to the gamepad-viewer wiki!
+Welcome to the Mini Padder wiki!
