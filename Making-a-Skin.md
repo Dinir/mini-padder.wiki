@@ -344,6 +344,10 @@ The points will be moved to `point + value * areaWidth` along its axis.
 
 This is made to render analog triggers on modern gamepads.
 
+---
+
+Font of the border texts in the drawings: Expression by [Eeve Somepx](https://somepx.itch.io).
+
 
 
 [`skin` folder]: https://github.com/Dinir/mini-padder/tree/master/skin
