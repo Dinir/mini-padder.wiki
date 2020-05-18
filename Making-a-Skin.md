@@ -213,7 +213,9 @@ Be cautious when deciding points of a path, as they are at the top-left corner o
 
 Draw a part of the spritesheet #`src` to the canvas. 
 
-This is a basic function that concatenate five parameters - src, srcPos, size, canvasPos, resize - and send it to the assigned `CanvasRenderingContext2D.drawImage()`. Other drawing instructions will also have these five parameters.
+This is a basic function that concatenate five parameters - src, srcPos, size, canvasPos, resize - and send it to `CanvasRenderingContext2D.drawImage()`. Other drawing instructions will also have these five parameters.
+
+If `resize` is not given, `size` will be used instead. (\[**resize**=size])
 
 ## drawImageByPos
 
@@ -233,7 +235,7 @@ This is a basic function that concatenate five parameters - src, srcPos, size, c
 
 Draw a sprite to the canvas, where the position on the canvas can be altered by a two-dimensional input.
 
-`canvasPos` is the centre of the alterable position. The sprite will be drawn at `canvasPos + posvalue * areaSize`.
+`canvasPos` is the centre of the alterable position. The sprite will be drawn at `canvasPos + posValue * areaSize`.
 
 This is made to render analog sticks on modern gamepads.
 
@@ -284,7 +286,7 @@ This is made to render sticks on a joystick.
 > Input:  
 > **pos** [x-axis: -1||0||1, y-axis: -1||0||1]
 
-Draw one of nine different sprites in one of nine different position on the canvas.
+Draw one of nine different sprites in one of nine different positions on the canvas.
 
 Unneeded direction can contain `null` instead.
 
@@ -338,7 +340,7 @@ Be cautious when deciding points of a path, as they are at the top-left corner o
 
 Each x or y axis of points can be separately defined alterable, and for alterable axis of a point the boolean value will decide where it will move toward along the input. `true` means it will move toward the positive end of its axis. Positive X is right, positive Y is down.
 
-The point will be moved to `point + value * areaWidth` in its axis.
+The points will be moved to `point + value * areaWidth` along its axis.
 
 This is made to render analog triggers on modern gamepads.
 
