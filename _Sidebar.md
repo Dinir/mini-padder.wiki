@@ -1,5 +1,7 @@
 # Usage Guide
 
+[How to Use](How-to-Use)
+
 Control Panel
 
 Hosting Mini Padder Locally
