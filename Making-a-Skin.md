@@ -4,7 +4,8 @@
 2. Write `config.json` that contains information of:  
     - what are the spritesheets
     - how should they be used
-3. Put spritesheets and `config.json` into a folder, and put the folder into `skin` folder.
+3. Put spritesheets and `config.json` into a folder, and put the folder into `skin` folder.  
+  Folder name should be made of alphanumericals, hyphen and underscore. For now letter case matters.
 4. In the Mini Padder control panel, open 'Skin List' and add the name of the folder to the list.
 
 
