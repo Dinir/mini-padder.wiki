@@ -2,11 +2,11 @@
 
 [How to Use](How-to-Use)
 
-Control Panel
-
 Hosting Mini Padder Locally
 
 # Customization
+
+Control Panel
 
 [Making a Skin](Making-a-Skin)
 
