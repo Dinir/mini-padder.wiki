@@ -1,0 +1,45 @@
+1. [Load Mini Padder](#load-mini-padder)
+2. [Adjust Dispay Size](#adjust-display-size)
+3. [Use Control Panel](#use-control-panel)
+
+---
+
+# Load Mini Padder
+
+![Browser Properties]
+
+Make a browser source, put the address of the [hosted webpage] (you can put your own if it's hosted in local).
+
+# Adjust Display Size
+
+![Crop: Transform]
+
+Right click the source, select *Transform -> Edit Transform...* and crop off outside of the intended display area. For one gamepad, 792px from right and 456px from bottom will work.
+
+After cropping, change the size of the bounding box to your preference. Aspect ratio of one gamepad is 16:9.
+
+**Do NOT alter the Size of a browser capture in its Transform window** unless you know what change you're making.
+
+# Use Control Panel
+
+To make a change using the control panel, right click the source and select *Interact*.
+
+---
+
+# Cropping via the Filter
+
+![Crop: Filter]
+
+Alternatively you can crop using the crop filter instead, which has a pro and a con:
+
+- The crop setting will be carried over when you copy the source via reference. Transform properties of a source don't carry over to its reference copy, unless you copied a group the source is included.
+- You can't access the control panel while the crop filter is active. You have to turn it off when making changes, and it will be shown on the video.  
+  And you know... it's very easy to forget making a change that reverts a temporary change you made, while streaming. How many times did you realize too late that the mic was still muted, or the scene was not changed?
+
+
+
+[hosted webpage]: https://dinir.github.io/mini-padder/
+
+[Browser Properties]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-browsercapture.png
+[Crop: Transform]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviatransform.png
+[Crop: Filter]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviafilter.png
