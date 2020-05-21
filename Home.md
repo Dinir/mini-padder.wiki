@@ -10,6 +10,7 @@ If you have a question, tell me at the [Issues] page.
 - Twitter https://twitter.com/DinirNertan/status/1256902886799233024
 - OBS Resource Page https://obsproject.com/forum/resources/mini-padder.944/
 
-Watch gameplay videos featuring **Mini Padder**: https://www.youtube.com/playlist?list=PLGsurKIDakgChvsoEf4aJQ4Rr11gubfCV
+Watch [gameplay videos][Mini Padder Showcase Playlist] featuring **Mini Padder**
 
 [Issues]: ./../issues
+[Mini Padder Showcase Playlist]: https://www.youtube.com/playlist?list=PLGsurKIDakgChvsoEf4aJQ4Rr11gubfCV
