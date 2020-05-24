@@ -12,4 +12,4 @@ The deadzone of the sticks in the mapping is not proper for the gamepad.
 
 Currently deadzone is assumed when you finish assigning inputs - while waiting your answer telling if it’s a gamepad or a joystick, it keeps tracking the most shifted value of both sticks, so try reassigning the inputs. 
 
-Also if you skip assigning any stick axes, it will put `”nosticks”` on the mapping’s properties, which makes the renderer to entirely skip rendering sticks. 
+Also if you skip assigning any stick axes, it will put `"nosticks"` on the mapping’s properties, which makes the renderer to entirely skip rendering sticks. 
