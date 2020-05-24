@@ -4,6 +4,8 @@
 
 Hosting Mini Padder Locally
 
+[Troubleshooting][]
+
 # Customization
 
 Control Panel
