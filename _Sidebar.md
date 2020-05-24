@@ -4,7 +4,7 @@
 
 Hosting Mini Padder Locally
 
-[Troubleshooting]()
+[Troubleshooting](Troubleshooting)
 
 # Customization
 
