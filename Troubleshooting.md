@@ -1,4 +1,4 @@
-Here are some issues I found that can be resolved by the user. 
+Here are some issues I was told that can be resolved on the user side. 
 
 # D-pad/stick I assigned moves weird. 
 
