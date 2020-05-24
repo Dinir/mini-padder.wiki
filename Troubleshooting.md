@@ -6,7 +6,7 @@ There’s a chance the assigned input is not actually seen by the computer as wh
 
 Check the manual of the gamepad to see if the part supports switching the input it sends as. Typically there is a switch with Left Stick, D-Pad, Right Stick labeled, or a button combination to change the input of the d-pad/stick. 
 
-# Analog sticks keep show up although I didn’t intentionally move them.
+# Analog sticks keep showing up although I didn’t intentionally move them.
 
 The deadzone of the sticks in the mapping is not proper for the gamepad. 
 
