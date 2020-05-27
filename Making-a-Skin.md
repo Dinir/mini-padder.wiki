@@ -5,8 +5,8 @@
     - what are the spritesheets
     - how should they be used
 3. Load the skin on Mini Padder
-    - (this feature is currently being developed)  
-      Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.
+    - ~~(this feature is currently being developed)  
+      Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.~~
     - (if Mini Padder is hosted locally)  
       Put spritesheets and `config.json` into a folder, and put the folder into `skin` folder.  
       Folder name should be made of alphanumericals, hyphen and underscore. For now letter case matters.
