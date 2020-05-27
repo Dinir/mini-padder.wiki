@@ -2,8 +2,6 @@
 
 [How to Use](How-to-Use)
 
-Hosting Mini Padder Locally
-
 [Troubleshooting](Troubleshooting)
 
 # Customization
