@@ -5,12 +5,10 @@
     - what are the spritesheets
     - how should they be used
 3. Load the skin on Mini Padder
-    - ~~(this feature is currently being developed)  
-      Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.~~
+    - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.
     - (if Mini Padder is hosted locally)  
-      Put spritesheets and `config.json` into a folder, and put the folder into `skin` folder.  
-      Folder name should be made of alphanumericals, hyphen and underscore. For now letter case matters.
-4. In the Mini Padder control panel, open 'Skin List' and add the name of the folder to the list.
+      Put spritesheets and `config.json` into a folder, and put the folder into `skin` folder. Folder name should be made of alphanumericals, hyphen and underscore. For now letter case matters.  
+      Then open 'Skin List' on the control panel, and add the name of the folder to the list.
 
 
 
@@ -37,7 +35,7 @@ Name of your skin.
 ### properties
 Tell GamepadRenderer this skin requires a different rendering approach.
 
-#### List of Defined Skin Properties
+#### Defined Skin Properties
 ##### `"joystick"`  
 - Renderer will skip rendering sticks when dpad is active.
 - Dpad rendering will use and update active state of left stick, which is used to determine fade-out timings.
@@ -48,32 +46,39 @@ Tell GamepadRenderer this skin requires a different rendering approach.
 ### src
 ```json
 [
-  "frame.png", "active.png"
+  "background.png", "frame.png", "active.png"
 ]
 ```
 
-List filenames of spritesheets for your skin.
+List filenames of spritesheets or static images for your skin. You can specify which source to use in instructions.
+
+A filename can be replaced by a link to the spritesheet, or a data URI.
 
 ### layer
 ```json
 [
   {
-    "name": "stick", "src": 0,
+    "name": "background", "background": 0,
+    "x": 0, "y": 8, "width": 256, "height": 128
+  },
+  {
+    "name": "stick",
     "x": 0, "y": 40, "width": 256, "height": 96
   },
   {
-    "name": "button", "src": 1,
+    "name": "button",
     "x": 0, "y": 8, "width": 256, "height": 128
   }
 ]
 ```
 
-Define the associated spritesheet, position, and size of each canvas used for your skin.
+Define the position and size of each canvas for your skin.
 
 - **name**  
   Define name for this layer so others can see what this layer is used for.
-- **src**  
-  The spritesheet this layer will use. It's the index of the spritesheet in `src`. To use the first spritesheet for an example, put `0`.
+- **background**  
+  If this layer is for displaying a static image, you can specify the image here. To use the first item in `src` for an example, put `0`.  
+  * There's no plan for applying the fade-out effect to a static image layer, and Mini Padder is intended to be displayed anywhere on a video without being too much of an obstruction. Consider this if you want to include a static image in your skin.
 - **x, y**  
   Position of the top left pixel of this layer.
 - **width, height**  
