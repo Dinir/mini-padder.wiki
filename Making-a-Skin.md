@@ -107,38 +107,24 @@ The actual order used in the code is written at the end of [GamepadRenderer.js],
 ```json
   "sticks": {
     "layer": 0,
-    "left": {},
-      "right": {}
+    "left": {}, "right": {}
   },
   "buttons": {
     "layer": 0,
     "dpad": {
       "layer": 0,
       "value": {},
-      "up": {},
-      "down": {},
-      "left": {},
-      "right": {}
+      "up": {}, "down": {}, "left": {}, "right": {}
     },
     "face": {
       "layer": 0,
-      "down": {},
-      "right": {},
-      "left": {},
-      "up": {},
-      "select": {},
-      "start": {},
-      "l3": {},
-      "r3": {},
-      "home": {},
-      "touchpad": {}
+      "down": {}, "right": {} ,"left": {}, "up": {},
+      "select": {}, "start": {}, "l3": {}, "r3": {},
+      "home": {}, "touchpad": {}
     },
     "shoulder": {
       "layer": 0,
-      "l1": {},
-      "r1": {},
-      "l2": {},
-      "r2": {}
+      "l1": {}, "r1": {}, "l2": {}, "r2": {}
     }
   }
 ````
