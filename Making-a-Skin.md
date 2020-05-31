@@ -118,7 +118,7 @@ The actual order used in the code is written at the end of [GamepadRenderer.js],
     },
     "face": {
       "layer": 0,
-      "down": {}, "right": {} ,"left": {}, "up": {},
+      "down": {}, "right": {}, "left": {}, "up": {},
       "select": {}, "start": {}, "l3": {}, "r3": {},
       "home": {}, "touchpad": {}
     },
