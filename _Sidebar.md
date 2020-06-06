@@ -2,6 +2,8 @@
 
 [How to Use](How-to-Use)
 
+Button Assignment
+
 [Troubleshooting](Troubleshooting)
 
 # Customization
