@@ -8,6 +8,8 @@
 
 # Customization
 
+CSS Selectors
+
 Control Panel
 
 - Button Assignment
