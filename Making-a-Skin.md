@@ -36,6 +36,7 @@ Name of your skin.
 
 ### author
 
+![Skin Author Display]  
 *(this feature is not yet implemented)*
 
 Put your name, twitter handle, or your website, anything that could represent you. It will be displayed as `by ${author}`, and recommended max length is 33.
@@ -517,6 +518,7 @@ Font of the border texts in the drawings: Expression by [Eeve Somepx](https://so
 [`skin` folder]: https://github.com/Dinir/mini-padder/tree/master/skin
 [GamepadRenderer.js]: https://github.com/Dinir/mini-padder/blob/master/js/module/GamepadRenderer.js
 
+[Skin Author Display]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/skin-author.png
 [instruction: clearRect]:                   https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-clearRect.png
 [instruction: clearPolygon]:                https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-clearPolygon.png
 [instruction: drawImage]:                   https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-drawImage.png
