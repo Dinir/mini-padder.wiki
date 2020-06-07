@@ -10,9 +10,9 @@
 
 [CSS Selectors](CSS-Selectors)
 
-Control Panel
+[Control Panel](Control-Panel)
 
-- Button Assignment
+- [Input Assignment](Control-Panel#input-assignment)
 
 [Making a Skin](Making-a-Skin)
 
