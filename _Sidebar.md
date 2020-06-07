@@ -8,7 +8,7 @@
 
 # Customization
 
-CSS Selectors
+[CSS Selectors](CSS-Selectors)
 
 Control Panel
 
