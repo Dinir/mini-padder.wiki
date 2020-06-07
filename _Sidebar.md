@@ -2,6 +2,8 @@
 
 [How to Use](How-to-Use)
 
+- [Crop Values](How-to-Use#crop-values)
+
 Button Assignment
 
 [Troubleshooting](Troubleshooting)
