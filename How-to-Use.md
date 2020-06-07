@@ -1,5 +1,6 @@
 1. [Load Mini Padder](#load-mini-padder)
 2. [Adjust Dispay Size](#adjust-display-size)
+    - [Crop Values](#crop-values)
 3. [Use Control Panel](#use-control-panel)
 
 ---
@@ -16,13 +17,15 @@ Personally I enable `Shutdown source when not visible` so the browser source won
 
 ![Crop: Transform]
 
-Right click the source, select *Transform -> Edit Transform...* and crop off outside of the intended display area. Control Panel will show you the crop value for single gamepad or all gamepads, and here's values for 2 or 3 gamepads.
-
-![Crop Values]
+Right click the source, select *Transform -> Edit Transform...* and crop off outside of the intended display area. Control Panel will show you the crop values for single gamepad or all gamepads. Refer to the next section for crop values for 2 or 3 gamepads.
 
 After cropping, change the size of the bounding box to your preference. Aspect ratio of one gamepad is 16:9.
 
 **Do NOT alter the Size of a browser capture in its Transform window** unless you know what change you're making.
+
+## Crop Values
+
+![Crop Values]
 
 # Use Control Panel
 
