@@ -22,6 +22,7 @@ For examples of the structure, check out `config.json` files in [`skin` folder] 
 ```json
 {
   "name": "",
+  "author": "",
   "properties": [],
   "src": [],
   "layer": [],
@@ -32,6 +33,19 @@ For examples of the structure, check out `config.json` files in [`skin` folder] 
 
 ### name
 Name of your skin.
+
+### author
+
+*(this feature is not yet implemented)*
+
+Put your name, twitter handle, or your website, anything that could represent you. It will be displayed as `by ${author}`, and recommended max length is 33.
+
+Whenever the skin is loaded or refreshed and this field is found, Mini Padder will show the name and the author on the skin for a couple seconds.
+
+A skin is refreshed when:
+- a gamepad is first discovered in a slot.
+- fade-out setting is changed.
+- a gamepad slot changed a skin.
 
 ### properties
 Tell GamepadRenderer this skin requires a different rendering approach.
@@ -177,6 +191,7 @@ Here you can copy this template and start making a skin.
 ```json
 {
   "name": "",
+  "author": "",
   "properties": [],
   "src": [],
   "layer": [
