@@ -4,13 +4,13 @@
 
 - [Crop Values](How-to-Use#crop-values)
 
-Button Assignment
-
 [Troubleshooting](Troubleshooting)
 
 # Customization
 
 Control Panel
+
+- Button Assignment
 
 [Making a Skin](Making-a-Skin)
 
