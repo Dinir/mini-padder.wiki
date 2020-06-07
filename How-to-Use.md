@@ -16,7 +16,9 @@ Personally I enable `Shutdown source when not visible` so the browser source won
 
 ![Crop: Transform]
 
-Right click the source, select *Transform -> Edit Transform...* and crop off outside of the intended display area. For one gamepad, 792px from right and 456px from bottom will work.
+Right click the source, select *Transform -> Edit Transform...* and crop off outside of the intended display area. Control Panel will show you the crop value for single gamepad or all gamepads, and here's values for 2 or 3 gamepads.
+
+![Crop Values]
 
 After cropping, change the size of the bounding box to your preference. Aspect ratio of one gamepad is 16:9.
 
@@ -38,10 +40,15 @@ Alternatively you can crop using the crop filter instead, which has a pro and a 
 - You can't access the control panel while the crop filter is active. You have to turn it off when making changes, and it will be shown on the video.  
   And you know... it's very easy to forget making a change that reverts a temporary change you made, while streaming. How many times did you realize too late that the mic was still muted, or the scene was not changed?
 
+---
+
+Crop value numbers in the drawing: Expression by [Eeve Somepx](https://somepx.itch.io).
+
 
 
 [hosted webpage]: https://dinir.github.io/mini-padder/
 
 [Browser Properties]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-browsercapture.png
 [Crop: Transform]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviatransform.png
+[Crop Values]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropvalues.png
 [Crop: Filter]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviafilter.png
