@@ -1,3 +1,7 @@
+[Home](Home)
+
+---
+
 # Usage Guide
 
 [How to Use](How-to-Use)
