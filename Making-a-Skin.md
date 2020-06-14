@@ -1,21 +1,38 @@
 # Procedure
 
+## To change the look of a default skin
+
+1. Download the default skin from [the repository folder][`skin` folder].  
+  You will need `*.mpskin.json`, and spritesheets that are listed in the json. Files starting with `_` are included as a reference for sprite positions.
+2. Edit the spritesheets.
+3. Load the json and spritesheets on the control panel.
+
+## To make a new skin
+
 1. Acquire design and sprites.
-2. Write `config.json` that contains information of:  
+2. Write `skinname.mpskin.json` that contains information of:  
+    - who made it *(optional)*
     - what are the spritesheets
     - how should they be used
 3. Load the skin on Mini Padder
     - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.
-    - (if Mini Padder is hosted locally)  
-      Put spritesheets and `config.json` into a folder, and put the folder into `skin` folder.  
-      Then open 'Skin List' on the control panel, and add the name of the folder to the list.  
-      Folder name should be made of alphanumericals, hyphen and underscore. For now letter case matters.
+    - Or if Mini Padder is hosted locally,  
+      - Put spritesheets and `skinname.mpskin.json` into a folder, and put the folder into `skin` folder:  
+        - `MiniPadder/skin/skinfoldername/skinname.mpskin.json`  
+          `MiniPadder/skin/skinfoldername/spritesheet0.png`  
+          `MiniPadder/skin/skinfoldername/spritesheet1.png`
+      - Then open 'Skin List' on the control panel, add an entry for your skin:  
+        - `['skinfoldername-skinname', 'actual skin name']`
+      - The entry should match the folder name and the json file name.  
+        Folder name should be made of alphanumerics and underscore.
+
+You can make several `*.mpskin.json` in a folder, so that they can all share the same spritesheets in the folder.
 
 
 
 # Structure of Skin Configuration JSON
 
-For examples of the structure, check out `config.json` files in [`skin` folder] in the repository.
+For examples of the structure, check out `*.mpskin.json` files in [`skin` folder] in the repository.
 
 ## Base Properties
 
@@ -32,12 +49,10 @@ For examples of the structure, check out `config.json` files in [`skin` folder] 
 ```
 
 ### name
-Name of your skin.
+Name of your skin. This is the name appears in the skin list on the control panel.
 
 ### author
-
-![Skin Author Display]  
-*(this feature is not yet implemented)*
+![Skin Author Display]
 
 Put your name, twitter handle, or your website, anything that could represent you. It will be displayed as `by ${author}`, and recommended max length is 33.
 
@@ -108,8 +123,6 @@ Instructions to render a group of inputs.
 - **Input Properties**  
   See [Input Properties](#input-properties).
 
-
-
 ## Input Properties
 
 Base properties `sticks` and `buttons` have one property named `layer` and other properties named and structured after the order of the inputs of a gamepad defined in the code. This part is about these Input Properties.
@@ -118,7 +131,7 @@ Base properties `sticks` and `buttons` have one property named `layer` and other
 
 While making Mini Padder I had to define an order that goes through every input of a "modern" gamepad - ones made since the late 2000: two sticks, four buttons, four shoulder buttons.
 
-The actual order used in the code is written at the end of [GamepadRenderer.js], but this is the structure they appear on the `config.json`:
+The actual order used in the code is written at the end of [GamepadRenderer.js], but this is the structure they appear on `*.mpskin.json`:
 
 ```json
   "sticks": {
@@ -185,7 +198,7 @@ Fade-out timer for the transition increases whenever the input is not considered
 
 
 
-# Blank config.json
+# blank.mpskin.json
 
 Here you can copy this template and start making a skin.
 
@@ -323,6 +336,8 @@ Here you can copy this template and start making a skin.
   }
 }
 ```
+
+
 
 # Instructions
 
