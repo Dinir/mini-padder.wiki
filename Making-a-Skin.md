@@ -23,7 +23,7 @@
           `MiniPadder/skin/skinfoldername/spritesheet1.png`
       - Then open 'Skin List' on the control panel, add an entry for your skin:  
         - `['skinfoldername-skinname', 'actual skin name']`
-      - The entry should match the folder name and the json file name.  
+      - The first string should match the folder name and the json file name.  
         Folder name should be made of alphanumerics and underscore.
 
 You can make several `*.mpskin.json` in a folder, so that they can all share the same spritesheets in the folder.
