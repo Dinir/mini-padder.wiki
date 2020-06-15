@@ -2,21 +2,23 @@
 
 ## To change the look of a default skin
 
-1. Download the default skin: [Gamepad][Gamepad Skin], [Joystick][Joystick Skin], [Mega Pad][Mega Pad Skin], [HBox][HBox Skin]  
+1. Download the default skin.  
+  [Gamepad][Gamepad Skin], [Joystick][Joystick Skin], [Mega Pad][Mega Pad Skin], [HBox][HBox Skin]  
   Files starting with `_` are included as a reference for sprite positions.
 2. Edit the spritesheets.
-3. Load the skin on Mini Padder
+3. Load the skin on Mini Padder.
     - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.  
       After the skin is loaded, you can copy the text from *Export & Import -> Custom Skin* to save it as a single json file.
 
 ## To make a new skin
 
 1. Acquire design and sprites.
-2. Write `skinname.mpskin.json` that contains information of:  
+2. Make `skinname.mpskin.json`.  
+  It contains information such as:  
     - who made it *(optional)*
     - what are the spritesheets
     - how should they be used
-3. Load the skin on Mini Padder
+3. Load the skin on Mini Padder.
     - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.  
       After the skin is loaded, you can copy the text from *Export & Import -> Custom Skin* to save it as a single json file.
     - Or if Mini Padder is hosted locally,  
