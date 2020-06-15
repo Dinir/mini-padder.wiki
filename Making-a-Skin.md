@@ -2,10 +2,12 @@
 
 ## To change the look of a default skin
 
-1. Download the default skin from [the repository folder][`skin` folder].  
-  You will need `*.mpskin.json`, and spritesheets that are listed in the json. Files starting with `_` are included as a reference for sprite positions.
+1. Download the default skin: [Gamepad][Gamepad Skin], [Joystick][Joystick Skin], [Mega Pad][Mega Pad Skin], [HBox][HBox Skin]  
+  Files starting with `_` are included as a reference for sprite positions.
 2. Edit the spritesheets.
-3. Load the json and spritesheets on the control panel.
+3. Load the skin on Mini Padder
+    - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.  
+      After the skin is loaded, you can copy the text from *Export & Import -> Custom Skin* to save it as a single json file.
 
 ## To make a new skin
 
@@ -15,18 +17,25 @@
     - what are the spritesheets
     - how should they be used
 3. Load the skin on Mini Padder
-    - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.
+    - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.  
+      After the skin is loaded, you can copy the text from *Export & Import -> Custom Skin* to save it as a single json file.
     - Or if Mini Padder is hosted locally,  
       - Put spritesheets and `skinname.mpskin.json` into a folder, and put the folder into `skin` folder:  
         - `MiniPadder/skin/skinfoldername/skinname.mpskin.json`  
           `MiniPadder/skin/skinfoldername/spritesheet0.png`  
           `MiniPadder/skin/skinfoldername/spritesheet1.png`
+        - Folder name should be made of alphanumerics and underscore.
+        - You can make several `*.mpskin.json` in a folder, all of which can share same spritesheets in the folder.
       - Then open 'Skin List' on the control panel, add an entry for your skin:  
-        - `['skinfoldername-skinname', 'actual skin name']`
-      - The first string should match the folder name and the json file name.  
-        Folder name should be made of alphanumerics and underscore.
+        - `["skinfoldername-skinname"]`
+        - The text should match the folder name and the json file name.
+        - If the two names above are identical, you can instead add it like `["skinfoldername"]`.
+        - The entry will be converted to have the display name, like `["skinfoldername-skinname", "Actual Name"]`.
 
-You can make several `*.mpskin.json` in a folder, so that they can all share the same spritesheets in the folder.
+[Gamepad Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/gamepad.mpskin.zip
+[Joystick Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/joystick.mpskin.zip
+[Mega Pad Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/megapad.mpskin.zip
+[HBox Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/hbox.mpskin.zip
 
 
 
