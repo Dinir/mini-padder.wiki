@@ -1,7 +1,6 @@
 [![GitHub closed issues](https://img.shields.io/github/issues-closed/Dinir/mini-padder?color=brightgreen)][Closed Issues]
 [![OBS Forum](https://img.shields.io/static/v1?label=&message=Forum&color=302e31&logo=obs-studio)][OBS Tool Page]
 [![Showcase Playlist](https://img.shields.io/static/v1?label=&message=Showcase&color=ff0000&logo=youtube)][Showcase Playlist]
-[![Release Tweet](https://img.shields.io/static/v1?label=&message=Release%20Tweet&color=1da1f2&logo=twitter&logoColor=white)][Release Tweet]
 [![Trello](https://img.shields.io/static/v1?label=&message=Board&color=0079bf&logo=trello)][Trello]
 
 [Closed Issues]: ./../issues?q=is%3Aissue+is%3Aclosed
