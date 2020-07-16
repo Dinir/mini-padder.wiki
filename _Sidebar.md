@@ -20,7 +20,7 @@
 
 [Making a Skin](Making-a-Skin)
 
-- [blank.mpskin.json](Making-a-Skin#blankmpskinjson)
+- [blank.mpskin.json](blank.mpskin.json)
 - [Instructions](Making-a-Skin#instructions)
 
 ---
