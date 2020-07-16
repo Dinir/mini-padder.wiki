@@ -34,11 +34,6 @@
         - If the two names above are identical, you can instead add it like `["skinfoldername"]`.
         - The entry will be converted to have the display name, like `["skinfoldername-skinname", "Actual Name"]`.
 
-[Gamepad Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/gamepad.mpskin.zip
-[Joystick Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/joystick.mpskin.zip
-[Mega Pad Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/megapad.mpskin.zip
-[HBox Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/hbox.mpskin.zip
-
 
 
 # Structure of Skin Configuration JSON
@@ -211,142 +206,7 @@ Fade-out timer for the transition increases whenever the input is not considered
 
 # blank.mpskin.json
 
-Here you can copy this template and start making a skin.
-
-```json
-{
-  "name": "",
-  "author": "",
-  "properties": [],
-  "src": [],
-  "layer": [
-    {
-      "name": "",
-      "x": 0, "y": 0, "width": 0, "height": 0
-    }
-  ],
-  "sticks": {
-    "layer": 0,
-    "left": {
-      "clear": [],
-      "off": [],
-      "on": []
-    },
-    "right": {
-      "clear": [],
-      "off": [],
-      "on": []
-    }
-  },
-  "buttons": {
-    "layer": 0,
-    "dpad": {
-      "layer": 0,
-      "value": {
-        "clear": [],
-        "off": [],
-        "on": []
-      },
-      "up": {
-        "clear": [],
-        "off": [],
-        "on": []
-      },
-      "down": {
-        "clear": [],
-        "off": [],
-        "on": []
-      },
-      "left": {
-        "clear": [],
-        "off": [],
-        "on": []
-      },
-      "right": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }
-    },
-    "face": {
-      "layer": 0,
-      "down": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "right": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "left": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "up": {
-        "clear": [],
-        "off": [],
-        "on": []
-      },
-      "select": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "start": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "l3": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "r3": {
-        "clear": [],
-        "off": [],
-        "on": []
-      },
-      "home": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "touchpad": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }
-    },
-    "shoulder": {
-      "layer": 0,
-      "l1": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "r1": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "l2": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }, 
-      "r2": {
-        "clear": [],
-        "off": [],
-        "on": []
-      }
-    }
-  }
-}
-```
+You can copy [the blank template] to start making a skin.
 
 
 
@@ -541,10 +401,18 @@ Font of the border texts in the drawings: Expression by [Eeve Somepx](https://so
 
 
 
+[Gamepad Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/gamepad.mpskin.zip
+[Joystick Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/joystick.mpskin.zip
+[Mega Pad Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/megapad.mpskin.zip
+[HBox Skin]: https://github.com/Dinir/mini-padder/raw/master/skin/hbox.mpskin.zip
+
 [`skin` folder]: https://github.com/Dinir/mini-padder/tree/master/skin
 [GamepadRenderer.js]: https://github.com/Dinir/mini-padder/blob/master/js/module/GamepadRenderer.js
 
 [Skin Author Display]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/skin-author.png
+
+[the blank template]: ./blank.mpskin.json
+
 [instruction: clearRect]:                   https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-clearRect.png
 [instruction: clearPolygon]:                https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-clearPolygon.png
 [instruction: drawImage]:                   https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-drawImage.png
