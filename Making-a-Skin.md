@@ -89,6 +89,8 @@ Tell GamepadRenderer this skin requires a different rendering approach.
 
 List filenames of spritesheets or static images for your skin. You can specify which source to use in instructions.
 
+For now you can list up to 4 images for a skin. The limit is there because I am not sure whether many images loaded on the page would hurt the performance. I would get rid of it when I am confident it will be okay for general usage cases.
+
 A filename can be replaced by a link to the spritesheet, or a data URI.
 
 ### layer
@@ -119,7 +121,7 @@ Define the position and size of each canvas for your skin.
 - **x, y**  
   Position of the top left pixel of this layer.
 - **width, height**  
-  Size of this layer.
+  Size of this layer. A layer can have a maximum size of 256×144.
 
 ### sticks, buttons
 Instructions to render a group of inputs.
