@@ -32,6 +32,11 @@ After cropping, change the size of the bounding box to your preference. Aspect r
 
 To make a change using the control panel, right click the source and select *Interact*.
 
+You can [remap the buttons][Input Assignment] of your controller, change deadzone thresholds, skins for each connected gamepads, display width of gamepads, and [fade-out effect duration][Fade-out].
+
+[Input Assignment]: ./Control-Panel#input-assignment
+[Fade-out]: ./Control-Panel#fade-out
+
 # Use Custom Skins
 
 Since 18 September 2020, I am trying to use the Issues board for sharing custom skins. Check out the [custom skins in the board][Custom Skins].
