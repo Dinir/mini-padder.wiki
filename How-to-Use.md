@@ -2,6 +2,7 @@
 2. [Adjust Dispay Size](#adjust-display-size)
     - [Crop Values](#crop-values)
 3. [Use Control Panel](#use-control-panel)
+4. [Use Custom Skins](#use-custom-skins)
 
 ---
 
@@ -31,6 +32,21 @@ After cropping, change the size of the bounding box to your preference. Aspect r
 
 To make a change using the control panel, right click the source and select *Interact*.
 
+# Use Custom Skins
+
+Since 18 September 2020, I am trying to use the Issues board for sharing custom skins. Check out the [custom skins in the board][Custom Skins].
+
+Download `Single File` upload of a skin you want to try.
+
+You can feed the custom skin to Mini Padder in two ways:
+
+![Import Custom Skin]
+
+1. Change the file extension to `json`, and upload it in `Import Custom Skin`. You can keep single file of custom skins and load one of them to change the currently loaded custom skin.
+2. Copy the entire content of the file, and paste it into `Export & Import` -> `Custom Skin` (if OBS Browser brings back the support for clipboard).
+
+If you make a custom skin, feel free to upload it to the board as well. Read [this pinned issue][Custom Skins Notice] to learn more.
+
 ---
 
 # Cropping via the Filter
@@ -54,4 +70,7 @@ Crop value numbers in the drawing: Expression by [Eeve Somepx](https://somepx.it
 [Browser Properties]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-browsercapture.png
 [Crop: Transform]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviatransform.png
 [Crop Values]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropvalues.png
+[Import Custom Skin]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-importcustomskin.png
 [Crop: Filter]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviafilter.png
+[Custom Skins]: ./../issues?q=label%3A%22custom+skin%22+is%3Aclosed
+[Custom Skins Notice]: ./../issues/9
