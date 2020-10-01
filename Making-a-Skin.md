@@ -204,6 +204,30 @@ Fade-out timer for the transition increases whenever the input is not considered
 - **dpad**  
   A joystick-like dpad is seen 'on' when its position is not [0, 0]. The other kind of dpad is just a group of four buttons and they'll be treated as separate buttons.
 
+#### Example on Left Stick and Dpad
+
+Some of the default skins use each instruction sets in a slightly different way to display the left stick and dpad in their own way. With XInput being the default usage case for the instruction sets, let's compare it to other skins.
+
+| LS        | `clear` | `off` | `on` |
+| --------- | ------- | ----- | ---- |
+| XInput    | clear area, draw frame | draw stick at position | draw pressed stick at position |
+| Joystick  | clear area, draw frame | draw stick at position | not used |
+| Megapad   | clear area, draw frame | draw dpad at non-neutral | not used |
+| Disc Dpad | clear area, draw frame | draw stick at position | draw pressed stick at position |
+
+| DPAD      | `clear` | `off` | `on` |
+| --------- | ------- | ----- | ---- |
+| XInput    | clear area | draw frame | draw pressed button |
+| Joystick  | clear area, draw frame | draw stick at neutral | draw stick at non-neutral |
+| Megapad   | clear area, draw frame | not used | draw dpad at non-neutral |
+| Disc Dpad | clear area | draw frame, draw dpad at neutral | draw frame, draw dpad at non-neutral |
+
+Joystick and Megapad have `joystick` property, and technically they use Left Stick sprite for both stick and dpad. Their Left Stick `off` set will display the movement, and Dpad `off` and `on` set will be used for neutral and non-neutral position, respectively. Note that their Dpad `clear` sets are also drawing their frame.
+
+Disc Dpad is a non-`joystick` skin that tries to mimic this stick movement on its Dpad part. Since Dpad is considered 'off' in its neutral position by default, The position is separately displayed using its `off` set. Both `off` and `on` set are drawing the frame, which may be changed in the future*.
+
+> *As of 3.7.3, fading-out process for buttons draws `clear` set with full opacity unless the skin has `joystick` property, making it not a good idea to include frame drawing in the sets for dpad. If I figure out it's not what I meant, I'll change this behaviour, so I can avoid having duplicated lines and move the instruction to the `clear` set. But this change won't break any skins made before with this duplicated lines, beside getting rid of the reason to keep the duplicated lines in the skin file.
+
 
 
 # blank.mpskin.json
