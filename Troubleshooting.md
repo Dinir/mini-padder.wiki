@@ -1,5 +1,11 @@
 Here are some issues I was told that can be resolved on the user side. 
 
+- [D-pad/stick I assigned moves weird.](#d-padstick-i-assigned-moves-weird)
+- [Analog sticks keep showing up although I didn’t move them.](#analog-sticks-keep-showing-up-although-i-didnt-move-them)
+- [I use DS4Windows, and I want to hide one of the two gamepads showing up.](#i-use-ds4windows-and-i-want-to-hide-one-of-the-two-gamepads-showing-up)
+
+- - -
+
 # D-pad/stick I assigned moves weird. 
 
 There’s a chance the assigned input is not actually seen by the computer as what it physically looks.
