@@ -16,7 +16,7 @@ Adjust the sticks to be at the position they should be neutral but not seen as s
 
 You can hide gamepad slots associated with a gamepad ID (VID/HID) using a [custom CSS option](CSS-Selectors) of your browser capture.
 
-Add this line as custom CSS, with `00000000` replaced with actual gamepad ID you want to hide:
+Add this line as custom CSS, and replace `00000000` with an actual gamepad ID you want to hide:
 
 ![Hide Gamepads]
 
