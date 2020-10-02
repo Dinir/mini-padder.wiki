@@ -24,6 +24,12 @@ Add this line as custom CSS, with `00000000` replaced with actual gamepad ID you
 #canvas-container > div[data-id="00000000"] { display: none; }
 ```
 
+If you need to show the gamepads again but don't want to remove the rule away, you can wrap the line with `/* ` and ` */`:
+
+```css
+/* #canvas-container > div[data-id="00000000"] { display: none; } */
+```
+
 Because the order of the actual gamepad and the simulated one is swapped after first re-connection, hiding ones with their gamepad ID would be helpful regardless which one is reaching Mini Padder first.
 
 ![Hide Gamepads: Screenshots]
