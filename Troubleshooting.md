@@ -11,3 +11,24 @@ Check the manual of the gamepad to see if the part supports switching the input 
 The deadzone of the sticks in the mapping is not properly set for the gamepad.
 
 Adjust the sticks to be at the position they should be neutral but not seen as such by the application, then click the corresponding button under *Update Deadzone* in control panel. The order of the buttons are same to the order under *Input Assignment*. Any stick input under the value set at the click will be ignored.
+
+# I use DS4Windows, and I want to hide one of the two gamepads showing up.
+
+You can hide gamepad slots associated with a gamepad ID (VID/HID) using a [custom CSS option](CSS-Selectors) of your browser capture.
+
+Add this line as custom CSS, with `00000000` replaced with actual gamepad ID you want to hide:
+
+![Hide Gamepads]
+
+```css
+#canvas-container > div[data-id="00000000"] { display: none; }
+```
+
+Because the order of the actual gamepad and the simulated one is swapped after first re-connection, hiding ones with their gamepad ID would be helpful regardless which one is reaching Mini Padder first.
+
+![Hide Gamepads: Screenshots]
+
+
+
+[Hide Gamepads]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/troubleshooting-hidegamepads.png
+[Hide Gamepads: Screenshots]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/troubleshooting-hidegamepads-screenshots.png
