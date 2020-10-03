@@ -4,6 +4,9 @@ A bit of detailed info for some sections of Control Panel.
 
 When you click the button and send any input (including the sensitive analog stick moving by its own), the assignment process starts. Then you can send input for parts shown on the screen until everything is assigned, then tell Mini Padder it's either a gamepad or a joystick, finishing the process.
 
+> Sometimes, the button you're told to press might not look like the button you have on the controller.  
+> Press the button that is visually similar to what you see on the screen. Skip it if you don't see anything on the screen.
+
 ## Full Order
 
 Here's the full order, and **some of them will be skipped when unnecessary or meaningless to check**.
