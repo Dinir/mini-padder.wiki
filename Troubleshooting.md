@@ -10,7 +10,7 @@ Here are some issues I was told that can be resolved on the user side.
 
 There’s a chance the assigned input is not actually seen by the computer as what it physically looks.
 
-Check the manual of the gamepad to see if the part supports switching the input it sends as. Typically there is a switch with Left Stick, D-Pad, Right Stick labeled, or a button combination to change the input of the d-pad/stick. 
+Check the manual of the gamepad to see if the part supports switching the input it sends as. Typically there is a switch with Left Stick, D-Pad, Right Stick labelled, or a button combination to change the input of the d-pad/stick. 
 
 # Analog sticks keep showing up although I didn’t move them.
 
