@@ -4,7 +4,7 @@
 
 # Usage Guide
 
-[How to Use](How-to-Use)
+[How to Use](How-to-Use) ([사용법](사용법))
 
 - [Crop Values](How-to-Use#crop-values)
 
