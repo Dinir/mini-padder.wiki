@@ -1,3 +1,7 @@
+**[한국어](./사용법)**
+
+---
+
 1. [Load Mini Padder](#load-mini-padder)
 2. [Adjust Dispay Size](#adjust-display-size)
     - [Crop Values](#crop-values)
