@@ -38,7 +38,8 @@ To make a change using the control panel, right click the source and select *Int
 
 You can [remap the buttons][Input Assignment] of your controller, change deadzone thresholds, skins for each connected gamepads, display width of gamepads, and [fade-out effect duration][Fade-out].
 
-When remapping the buttons, press the button that looks similar to the button shown on the screen, and press the button you set as 'A' to skip when it's not there. Press 'B' button or click the button with the gamepad name to abort.
+When remapping the buttons, press the button that looks similar to the button shown on the screen, and press the button you set as 'A' to skip when it's not there. Press 'B' button or click the button with the gamepad name to abort.  
+__When assigning a joystick, check which type of input the stick is set to. It's either Left Stick, Right Stick, or D-pad.__ While assigning, you can move the stick for only the corresponding type, and skip the others.
 
 [Input Assignment]: ./Control-Panel#input-assignment
 [Fade-out]: ./Control-Panel#fade-out
