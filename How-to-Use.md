@@ -35,20 +35,20 @@ After cropping, change the size of the bounding box to your preference. Aspect r
 
 # Start Using
 
-Make any input from your connected controller to see the display working. If your controller has a standard mapping and shown as the type of the controller it is on the screen, you're all set!
+Make any input from your connected gamepad to see the display working. If your gamepad has a standard mapping and shown as the type of the gamepad it is on the screen, you're all set!
 
-To change the mapping or the skin of the controller, take a time to look at the control panel.
+To change the mapping or the skin of the gamepad, take a time to look at the control panel.
 
 # Use Control Panel
 
 To make a change using the control panel, right click the source and select *Interact*.
 
-You can [remap the buttons][Input Assignment] of your controller, change deadzone thresholds, skins for the connected controllers, display width of gamepads, and [fade-out effect duration][Fade-out].
+You can [remap the buttons][Input Assignment] of your controller, change deadzone thresholds, skins for connected gamepads, display width of gamepads, and [fade-out effect duration][Fade-out].
 
 When remapping the buttons, press the button that looks similar to the button shown on the screen, and press the button you set as 'A' to skip when it's not there. Press 'B' button or click the button with the gamepad name to abort.  
 __When assigning a joystick, check which type of input the stick is set to. It's either Left Stick, Right Stick, or D-pad.__ While assigning, you can move the stick for only the corresponding type, and skip the others.
 
-Skin is assigned by the ID of controllers. Therefore you can't set different skins to multiple controllers of the same kind.
+A skin is assigned by the ID of gamepads. Therefore you can't set different skins to multiple gamepads of the same kind.
 
 [Input Assignment]: ./Control-Panel#input-assignment
 [Fade-out]: ./Control-Panel#fade-out
