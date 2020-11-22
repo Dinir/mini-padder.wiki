@@ -4,11 +4,18 @@
 
 1. Download the default skin.  
   [Gamepad][Gamepad Skin], [Joystick][Joystick Skin], [Mega Pad][Mega Pad Skin], [HBox][HBox Skin]  
-  Files starting with `_` are included as a reference for sprite positions.
+  Files starting with `_` are included as a reference for sprite positions, and don't need to be loaded to Mini Padder.
 2. Edit the spritesheets.
+    - **Gamepad (xinput, dinput)**, **Joystick**, **Mega Pad**  
+      `frame.png`, `active.png`
+    - **Gamepad (disc)**  
+      `frame-disc.png`, `active-disc.png`
+    - **HBox**  
+      `inactive.png`, `active.png`
 3. Load the skin on Mini Padder.
-    - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.  
-      After the skin is loaded, you can copy the text from *Export & Import -> Custom Skin* to save it as a single json file.
+    - Click *Import Custom Skin -> Choose Files* and select the skin json along with its required spritesheets at once.  
+      If you're satisfied with the modified result, you can save text from *Export & Import -> Custom Skin* as a single json file, and share it to other people.
+    - Loading another custom skin will replace the one loaded before.
 
 ## To make a new skin
 
