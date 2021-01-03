@@ -317,16 +317,16 @@ If `resize` is not given, `size` will be used instead. (\[**resize**=size])
 > **areaSize** [number, number]
 
 > Input:  
-> **pos** [x-axis: -1 ~ 1, y-axis: -1 ~ 1]
+> **pos** [x-axis: -1 ~ 1, y-axis: -1 ~ 1]  
 > **value** as pos 0 ~ 1
 
 Draw a sprite to the canvas, where the position on the canvas can be altered by a two-dimensional input.
 
 `canvasPos` is the centre of the alterable position. The sprite will be drawn at `canvasPos + posValue * areaSize`.
 
-When using this instruction for a single-axis input, Renderer will convert the input into a two-dimensional one where both axis values are set to `(pos - 0.5) * 2`. `areaSize` can have `0`, which disables the corresponding axis from moving the position. `areaSize` with a negative number will reverse the movement direction for that axis.
+When using this instruction for a single-axis input, Renderer will convert the input into a two-dimensional one where both axis values are set to `(pos - 0.5) * 2`. `areaSize` number can be `0`, which disables the corresponding axis from moving the position. If it's a negative number, the axis will move the position in a reverse direction.
 
-As drawn in the picture above, `areaSize` spreads in all four directions from `canvasPos`: the actual length of one side is twice of the number given. It's the same even when using a single-axis input, so put `canvasPos` at a position when the input is half pressed, and decide the `areaSize` number accordingly.
+As drawn in the picture above, `areaSize` spreads in all four directions from `canvasPos`: the actual length of one side is twice of the number given. It's the same even when using a single-axis input. For this case, put `canvasPos` at a half-pressed position, and decide the `areaSize` number accordingly.
 
 This is made to render analog sticks on modern gamepads.
 
