@@ -86,6 +86,10 @@ Tell GamepadRenderer this skin requires a different rendering approach.
 - Dpad rendering will only look for `value` in `ProcessedGamepadChange.buttons.dpad` and skip other directional members.
   - `value` contains entire dpad state as `[xAxisValue, yAxisValue]`,  
     while other members contain state for one button each of them are mapped to.
+##### `"nostickbutton"`
+- Changes how Renderer decide if a stick is 'on'. Simply moving it outside its deadzone will put it on 'on' state.
+- Default behaviour without this property puts 'on' state when the stick is being pressed. This is covered later in [Active State Condition](#active-state-condition).
+- Mainly for games where the stick press is irrelevant, and where there's a need to distinguish a non-neutral position from a neutral one.
 
 ### src
 ```json
@@ -227,13 +231,11 @@ Some of the default skins use each instruction sets in a slightly different way 
 | XInput    | clear area | draw frame | draw pressed button |
 | Joystick  | clear area, draw frame | draw stick at neutral | draw stick at non-neutral |
 | Megapad   | clear area, draw frame | not used | draw dpad at non-neutral |
-| Disc Dpad | clear area | draw frame, draw dpad at neutral | draw frame, draw dpad at non-neutral |
+| Disc Dpad | clear area, draw frame | draw dpad at neutral | draw dpad at non-neutral |
 
 Joystick and Megapad have `joystick` property, and technically they use Left Stick sprite for both stick and dpad. Their Left Stick `off` set will display the movement, and Dpad `off` and `on` set will be used for neutral and non-neutral position, respectively. Note that their Dpad `clear` sets are also drawing their frame.
 
-Disc Dpad is a non-`joystick` skin that tries to mimic this stick movement on its Dpad part. Since Dpad is considered 'off' in its neutral position by default, The position is separately displayed using its `off` set. Both `off` and `on` set are drawing the frame, which may be changed in the future*.
-
-> *As of 3.7.3, fading-out process for buttons draws `clear` set with full opacity unless the skin has `joystick` property, making it not a good idea to include frame drawing in the sets for dpad. If I figure out it's not what I meant, I'll change this behaviour, so I can avoid having duplicated lines and move the instruction to the `clear` set. But this change won't break any skins made before with this duplicated lines, beside getting rid of the reason to keep the duplicated lines in the skin file.
+Disc Dpad is a non-`joystick` skin that tries to mimic the stick movement on its Dpad part. Since Dpad is considered 'off' in its neutral position by default, The position is separately displayed using its `off` set. 
 
 
 
