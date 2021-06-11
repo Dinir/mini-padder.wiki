@@ -55,9 +55,7 @@ A skin is assigned by the ID of gamepads. Therefore you can't set different skin
 
 # Use Custom Skins
 
-Since 18 September 2020, I am trying to use the Issues board for sharing custom skins. Check out the [custom skins in the board][Custom Skins].
-
-Download `Single File` upload of a skin you want to try.
+I am using Discussions as a place to share custom skins. Browse the uploaded [skins][Custom Skins], and download `Single File` upload of a skin you want to try.
 
 You can feed the custom skin to Mini Padder in two ways:
 
@@ -66,7 +64,7 @@ You can feed the custom skin to Mini Padder in two ways:
 1. Change the file extension to `json`, and upload it in `Import Custom Skin`. You can keep single files of custom skins and load one of them to change the currently loaded custom skin.
 2. Copy the entire content of the file, and paste it into `Export & Import` -> `Custom Skin` (if OBS Browser brings back the support for clipboard).
 
-If you make a custom skin, feel free to upload it to the board as well. Read [this pinned issue][Custom Skins Notice] to learn more.
+If you make a custom skin, feel free to share it here. Read [this pinned discussion][Custom Skins Notice] to learn more.
 
 ---
 
@@ -93,5 +91,5 @@ Crop value numbers in the drawing: Expression by [Eeve Somepx](https://somepx.it
 [Crop Values]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropvalues.png
 [Import Custom Skin]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-importcustomskin.png
 [Crop: Filter]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/howtouse-cropviafilter.png
-[Custom Skins]: ./../issues?q=label%3A%22custom+skin%22+is%3Aclosed
-[Custom Skins Notice]: ./../issues/9
+[Custom Skins]: ./../discussions/categories/custom-skins
+[Custom Skins Notice]: ./../discussions/14
