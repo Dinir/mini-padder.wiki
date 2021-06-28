@@ -3,7 +3,7 @@
 ---
 
 1. [Load Mini Padder](#load-mini-padder)
-2. [Adjust Dispay Size](#adjust-display-size)
+2. [Adjust Display Size](#adjust-display-size)
     - [Crop Values](#crop-values)
 3. [Start Using](#start-using)
 4. [Use Control Panel](#use-control-panel)
