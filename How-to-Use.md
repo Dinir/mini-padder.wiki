@@ -55,14 +55,14 @@ A skin is assigned by the ID of gamepads. Therefore you can't set different skin
 
 # Use Custom Skins
 
-I am using Discussions as a place to share custom skins. Browse the uploaded [skins][Custom Skins], and download `Single File` upload of a skin you want to try.
+I am using Discussions as a place to share custom skins. Browse the uploaded [skins][Custom Skins], and download 'Single File' upload of a skin you want to try.
 
 You can feed the custom skin to Mini Padder in two ways:
 
 ![Import Custom Skin]
 
-1. Change the file extension to `json`, and upload it in `Import Custom Skin`. You can keep single files of custom skins and load one of them to change the currently loaded custom skin.
-2. Copy the entire content of the file, and paste it into `Export & Import` -> `Custom Skin` (if OBS Browser brings back the support for clipboard).
+1. Upload the file on `*Import Custom Skin*. You can keep other single files of custom skins and load one of them to change the currently loaded custom skin.
+2. Copy the entire content of the file, and paste it into *Export & Import* -> *Custom Skin*.
 
 If you make a custom skin, feel free to share it here. Read [this pinned discussion][Custom Skins Notice] to learn more.
 
