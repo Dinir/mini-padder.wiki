@@ -13,39 +13,40 @@
     - **HBox**  
       `inactive.png`, `active.png`
 3. Load the skin on Mini Padder.
-    - Click *Import Custom Skin -> Choose Files* and select the skin json along with its required spritesheets at once.  
-      If you're satisfied with the modified result, you can save text from *Export & Import -> Custom Skin* as a single json file, and share it to other people.
+    - Click *Import Custom Skin -> Choose Files* and select the json config file along with its required spritesheets at once.  
+      If you're satisfied with the modified result, you can save text from *Export & Import -> Custom Skin* as a single txt file, and share it to other people.
     - Loading another custom skin will replace the one loaded before.
 
 ## To make a new skin
 
 1. Acquire design and sprites.
-2. Make `skinname.mpskin.json`.  
-  It contains information such as:  
+2. Make a config file.  
+  If you're making one to include in a locally hosted Mini Padder, filename can't include hyphens (`-`). Otherwise there's no limitation.  
+  File extension can be `.txt` or `.json`. I recommend using `.json` because it makes editing easier on text editors made for coding uses.  
+  A config file will contain information such as:  
     - who made it *(optional)*
     - what are the spritesheets
     - how should they be used
 3. Load the skin on Mini Padder.
     - Load the json and spritesheets on the control panel. You can click 'Choose Files' and select all the files.  
-      After the skin is loaded, you can copy the text from *Export & Import -> Custom Skin* to save it as a single json file.
+      After the skin is loaded, you can copy the text from *Export & Import* -> *Custom Skin* to save it as a single text file.
     - Or if Mini Padder is hosted locally,  
-      - Put spritesheets and `skinname.mpskin.json` into a folder, and put the folder into `skin` folder:  
-        - `MiniPadder/skin/skinfoldername/skinname.mpskin.json`  
+      - Put spritesheets and the config file `skinname.json` into a folder, and put the folder into `skin` folder:  
+        - `MiniPadder/skin/skinfoldername/skinname.json`  
           `MiniPadder/skin/skinfoldername/spritesheet0.png`  
           `MiniPadder/skin/skinfoldername/spritesheet1.png`
-        - Folder name should be made of alphanumerics and underscore.
-        - You can make several `*.mpskin.json` in a folder, all of which can share same spritesheets in the folder.
+        - Folder name shouldn't include hyphens.
+        - You can make several config files in a folder, all of which can share the same spritesheets in the folder.
       - Then open 'Skin List' on the control panel, add an entry for your skin:  
         - `["skinfoldername-skinname"]`
         - The text should match the folder name and the json file name.
-        - If the two names above are identical, you can instead add it like `["skinfoldername"]`.
-        - The entry will be converted to have the display name, like `["skinfoldername-skinname", "Actual Name"]`.
+        - If the two names above are identical, you can instead add it like `["skinfoldername"]`. The entry will be converted to have the display name, like `["skinfoldername-skinname", "Actual Name"]`.
 
 
 
 # Structure of Skin Configuration JSON
 
-For examples of the structure, check out `*.mpskin.json` files in [`skin` folder] in the repository.
+For examples of the structure, check out the config files in [`skin` folder] in the repository.
 
 ## Base Properties
 
@@ -150,7 +151,7 @@ Base properties `sticks` and `buttons` have one property named `layer` and other
 
 While making Mini Padder I had to define an order that goes through every input of a "modern" gamepad - ones made since the late 2000: two sticks, four buttons, four shoulder buttons.
 
-The actual order used in the code is written at the end of [GamepadRenderer.js], but this is the structure they appear on `*.mpskin.json`:
+The actual order used in the code is written at the end of [GamepadRenderer.js], but this is the structure they appear on default config files:
 
 ```json
   "sticks": {
@@ -239,7 +240,7 @@ Disc Dpad is a non-`joystick` skin that tries to mimic the stick movement on its
 
 
 
-# blank.mpskin.json
+# blank.json
 
 You can copy [the blank template] to start making a skin.
 
@@ -451,7 +452,7 @@ Font of the border texts in the drawings: Expression by [Eeve Somepx](https://so
 
 [Skin Author Display]: https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/skin-author.png
 
-[the blank template]: ./blank.mpskin.json
+[the blank template]: ./blank.json
 
 [instruction: clearRect]:                   https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-clearRect.png
 [instruction: clearPolygon]:                https://raw.githubusercontent.com/Dinir/mini-padder/master/image/wiki/drawInstructions-clearPolygon.png
