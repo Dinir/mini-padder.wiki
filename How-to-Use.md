@@ -61,7 +61,7 @@ You can feed the custom skin to Mini Padder in two ways:
 
 ![Import Custom Skin]
 
-1. Upload the file on `*Import Custom Skin*. You can keep other single files of custom skins and load one of them to change the currently loaded custom skin.
+1. Upload the file on *Import Custom Skin*. You can keep other single files of custom skins and load one of them to change the currently loaded custom skin.
 2. Copy the entire content of the file, and paste it into *Export & Import* -> *Custom Skin*.
 
 If you make a custom skin, feel free to share it here. Read [this pinned discussion][Custom Skins Notice] to learn more.
