@@ -100,8 +100,7 @@ Tell GamepadRenderer this skin requires a different rendering approach.
 ```
 
 List filenames of spritesheets or static images for your skin. You can specify which source to use in instructions.
-
-For now you can list up to 4 items for a skin. The limit is there because I am not sure whether many images loaded on the page would hurt the performance. I would get rid of it when I am confident it will be okay for general usage cases.
+Up to 15 items for a skin can be listed.
 
 A filename can be replaced by a link to the spritesheet, or a data URI.
 
