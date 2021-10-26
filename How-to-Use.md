@@ -17,7 +17,7 @@
 
 Make a browser source, put the address of the [hosted webpage] (you can put your own if it's hosted in local), and the size. Recommended Width and Height is 1048 × 600.
 
-Personally I enable `Shutdown source when not visible` so the browser source won't be taking the computer resource when it's not shown on the video.
+Personally I enable *Shutdown source when not visible* so the browser source won't be taking the computer resource when it's not shown on the video.
 
 # Adjust Display Size
 
