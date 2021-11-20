@@ -291,17 +291,19 @@ Be cautious when deciding points of a path, as they are at the top-left corner o
   "src": 0, "srcPos": [342, 0], "size": [24, 32], "canvasPos": [36, 44]
 }
 ```
+> \[**layer**] number  
 > **src** number  
 > **srcPos** [number, number]  
 > **size** [number, number]  
 > **canvasPos** [number, number]  
 > \[**resize**=size] [number, number]
 
-Draw a part of the spritesheet #`src` to the canvas. 
+Draw a part of the spritesheet #`src` to the canvas.
 
-This is a basic function that concatenate five parameters - src, srcPos, size, canvasPos, resize - and send it to `CanvasRenderingContext2D.drawImage()`. Other drawing instructions will also have these five parameters.
+#`layer` to draw, and `resize` of the part can be manually given.  
+When they are not given, the default is the last layer found in the hierarchy of the configuration, and original size of the part of the image.
 
-If `resize` is not given, `size` will be used instead. (\[**resize**=size])
+This is a basic function that concatenate five parameters - src, srcPos, size, canvasPos, resize - and send it to `CanvasRenderingContext2D.drawImage()`. Other drawing instructions will also have all the six parameters (including layer) listed here.
 
 ## drawImageByPos
 
