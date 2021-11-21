@@ -10,6 +10,8 @@
       `frame.png`, `active.png`
     - **Gamepad (disc)**  
       `frame-disc.png`, `active-disc.png`
+    - **Gamepad (fcommander)**  
+      `frame-fcommander.png`, `active-fcommander.png`
     - **HBox**  
       `inactive.png`, `active.png`
 3. Load the skin on Mini Padder.
