@@ -23,16 +23,16 @@ Here's the full order, and **some of them will be skipped when unnecessary or me
   Right,
   - If dpad input is sent as a single value, it will skip right to Select after receiving input for Down. Mostly a case for joysticks.
   - If skipped by a user, it will skip right to Select.
-- Select,  
-  Start,  
-  Home,  
-  Touchpad,
 - L1/LB,  
   R1/RB,  
   L2/LT,  
   R2/RT,
   - If L1/LB is skipped by a user, all shoulder buttons will be skipped.
   - If L2/LT is skipped by a user, R2/RT will be also skipped.
+- Select,  
+  Start,  
+  Home,  
+  Touchpad,
 - Left Stick X,  
   Left Stick Y,
   - If skipped by a user, it will skip to LS Click.
