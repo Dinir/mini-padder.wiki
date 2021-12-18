@@ -21,8 +21,8 @@ Here's the full order, and **some of them will be skipped when unnecessary or me
   Left,  
   Up,  
   Right,
-  - If dpad input is sent as a single value, it will skip right to Select after receiving input for Down. Mostly a case for joysticks.
-  - If skipped by a user, it will skip right to Select.
+  - If dpad input is sent as a single value, it will skip right to shoulders after receiving input for Down. Mostly a case for joysticks.
+  - If skipped by a user, it will skip right to shoulders.
 - L1/LB,  
   R1/RB,  
   L2/LT,  
